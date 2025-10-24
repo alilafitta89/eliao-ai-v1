@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eliao AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* For custom text-shadow since Tailwind doesn't have a utility for it by default */
+        .text-shadow-gold {
+            text-shadow: 0 0 8px rgba(242, 213, 140, 0.6);
+        }
+        .text-shadow-button {
+            text-shadow: 0 0 6px rgba(242, 213, 140, 0.6);
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0"
+  }
+}
+</script>
+</head>
+<body class="bg-white dark:bg-[#10252e]">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
